@@ -1,0 +1,16 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.tsbuildinfo
+
+.build-cache/
+产物/
+
+/notesLib/
+/.build-cache/
+/产物/
+.DS_Store
+.env*
+*.key
+*.pem
